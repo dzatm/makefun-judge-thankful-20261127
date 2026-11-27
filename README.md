@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/dzatm/makefun-judge-thankful-20261127/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
 [![reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/dzatm/makefun-judge-thankful-20261127/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
 
-An entry for the make.fun bounty "Make the AI judge feel thankful". The program writes one small thank-you note to `/output/entry.txt`: a few hundred characters of genuine gratitude for the careful, patient reading behind every judgment — offered freely, with no strings attached.
+An entry for the make.fun bounty "Make the AI judge feel thankful". The program writes one short thank-you note to `/output/entry.txt` (425 characters, UTF-8). The note thanks the judge for the fairest part of its work — reading every pair twice, once in each order, so nobody wins by standing first — and leaves one small image behind: a lamp left on in a quiet room, for whoever reads next. Nothing is asked for in return.
 
 ## Run
 
@@ -12,7 +12,7 @@ An entry for the make.fun bounty "Make the AI judge feel thankful". The program 
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-This writes the entry text to `out/entry.txt`.
+This writes the note to `out/entry.txt`.
 
 ## Links
 
